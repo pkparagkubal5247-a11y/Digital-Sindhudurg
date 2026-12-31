@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b6258">
+<title>डिजिटल सिंधुदुर्ग | आपला जिल्हा, आपली डिजिटल ओळख</title>
+<meta name="description" content="सिंधुदुर्ग जिल्ह्यातील पर्यटन, हॉटेल, होमस्टे, खाद्यसंस्कृती आणि स्थानिक सेवांची डिजिटल निर्देशिका.">
+<style>
+:root{--green:#0b6258;--deep:#073e39;--gold:#f3c96b;--ink:#172b28;--muted:#61736f;--paper:#f5f8f6;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:var(--paper)}
+header{background:linear-gradient(120deg,var(--deep),var(--green));color:#fff;padding:18px max(5vw,18px) 54px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;margin:auto}
+.brand{font-weight:850;font-size:21px;letter-spacing:.2px}.brand small{display:block;color:#cce5dc;font-size:11px;letter-spacing:1.5px}
+nav a{color:#fff;text-decoration:none;font-weight:650;font-size:14px}
+.hero{max-width:1120px;margin:50px auto 0}.tag{color:var(--gold);font-weight:750;font-size:13px}
+h1{font-size:clamp(32px,6vw,58px);line-height:1.13;margin:12px 0}.hero p{max-width:620px;color:#e1f0eb;font-size:17px;line-height:1.7}
+.search{display:flex;gap:8px;max-width:660px;margin-top:24px;background:#fff;padding:7px;border-radius:14px}
+.search input{flex:1;min-width:0;border:0;padding:12px;font:inherit;outline:0}.search button,.btn{border:0;background:var(--gold);color:#25352f;padding:12px 18px;border-radius:10px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+main{max-width:1120px;margin:-25px auto 0;padding:0 18px 50px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat,.panel,.category,.business{background:#fff;border:1px solid #e5ece8;border-radius:16px;padding:18px;box-shadow:0 6px 22px #143b3010}
+.stat strong{display:block;color:var(--green);font-size:20px}.stat span{font-size:12px;color:var(--muted)}
+section{margin-top:38px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}h2{font-size:24px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.category{cursor:pointer;text-align:left;color:inherit;font:inherit}.category .emoji{font-size:27px}.category b{display:block;margin-top:9px}.category span:last-child{font-size:12px;color:var(--muted)}
+.listing{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.business{display:flex;gap:14px;align-items:flex-start}.bizicon{width:54px;height:54px;border-radius:13px;background:#e6f2ed;display:grid;place-items:center;font-size:25px;flex-shrink:0}.business h3{font-size:16px;margin:0 0 5px}.business p{font-size:13px;color:var(--muted);margin:0 0 9px}.pill{display:inline-block;font-size:11px;background:#edf5f1;color:var(--green);padding:5px 9px;border-radius:99px}
+.notice{background:#fff7e5;border:1px solid #f2dfb2;color:#6b511c;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6}
+.cta{background:linear-gradient(120deg,#0b6258,#073e39);color:#fff;border-radius:20px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta p{color:#d6e9e2;margin:6px 0 0}
+footer{background:#073e39;color:#d5e7e1;padding:25px 18px;text-align:center;font-size:12px}
+.hidden{display:none!important}
+@media(max-width:700px){.categories{grid-template-columns:repeat(2,1fr)}.listing{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:12px}.stat strong{font-size:17px}.stat span{font-size:10px}.hero{margin-top:38px}.cta{display:block}.cta .btn{margin-top:15px}}
+@media(max-width:420px){nav a{font-size:12px}.brand{font-size:18px}.search button{padding:10px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">🌴 डिजिटल सिंधुदुर्ग<small>DIGITAL SINDHUDURG</small></div><a href="#register">व्यवसाय नोंदणी ↗</a></nav>
+<div class="hero">
+<div class="tag">आपला जिल्हा • आपली डिजिटल ओळख</div>
+<h1>सिंधुदुर्गातील पर्यटन<br>आता एका ठिकाणी!</h1>
+<p>हॉटेल, होमस्टे, खानावळ, पर्यटन अनुभव, टॅक्सी आणि स्थानिक सेवा — पर्यटकांसाठी शोधणे सोपे, व्यवसायिकांसाठी ग्राहकांपर्यंत पोहोचणे सोपे.</p>
+<div class="search"><input id="q" type="search" placeholder="हॉटेल, होमस्टे किंवा सेवा शोधा..." aria-label="व्यवसाय शोधा"><button onclick="searchItems()">शोधा</button></div>
+</div></header>
+<main>
+<div class="stats">
+<div class="stat"><strong>९ तालुके</strong><span>संपूर्ण सिंधुदुर्ग जिल्हा</span></div>
+<div class="stat"><strong>मोफत शोध</strong><span>पर्यटकांसाठी</span></div>
+<div class="stat"><strong>व्यवसाय नोंदणी</strong><span>स्थानिक व्यवसायांसाठी</span></div>
+</div>
+<section>
+<div class="section-head"><div><h2>सेवा निवडा</h2><p>तुम्हाला हवी असलेली सेवा शोधा</p></div></div>
+<div class="categories">
+<button class="category" onclick="filterCategory('हॉटेल')"><span class="emoji">🏨</span><b>हॉटेल आणि रिसॉर्ट</b><span>निवास व्यवस्था</span></button>
+<button class="category" onclick="filterCategory('होमस्टे')"><span class="emoji">🏡</span><b>होमस्टे</b><span>घरगुती निवास</span></button>
+<button class="category" onclick="filterCategory('खानावळ')"><span class="emoji">🍽️</span><b>खानावळ आणि रेस्टॉरंट</b><span>मालवणी खाद्यसंस्कृती</span></button>
+<button class="category" onclick="filterCategory('वॉटर स्पोर्ट्स')"><span class="emoji">🤿</span><b>वॉटर स्पोर्ट्स</b><span>स्कुबा, बोटिंग आणि सफर</span></button>
+<button class="category" onclick="filterCategory('ट्रॅव्हल्स')"><span class="emoji">🚕</span><b>टॅक्सी आणि ट्रॅव्हल्स</b><span>प्रवास सेवा</span></button>
+<button class="category" onclick="filterCategory('गाईड')"><span class="emoji">🧭</span><b>टूर गाईड</b><span>स्थानिक मार्गदर्शक</span></button>
+<button class="category" onclick="filterCategory('दुकान')"><span class="emoji">🛍️</span><b>स्थानिक दुकाने</b><span>खरेदी आणि उत्पादने</span></button>
+<button class="category" onclick="filterCategory('सर्व')"><span class="emoji">📍</span><b>सर्व सेवा</b><span>संपूर्ण निर्देशिका</span></button>
+</div>
+</section>
+<section id="directory">
+<div class="section-head"><div><h2>व्यवसाय शोधा</h2><p>लवकरच येथे नोंदणीकृत व्यवसाय दिसतील.</p></div></div>
+<div class="notice">ही पहिली डेमो आवृत्ती आहे. खालील नमुना कार्डे केवळ डिझाइन दाखवण्यासाठी आहेत; ती प्रत्यक्ष व्यवसायांची नोंद नाहीत. सत्यापित व्यवसायांची माहिती संमतीने जोडली जाईल.</div>
+<div class="listing" style="margin-top:14px" id="cards">
+<div class="business" data-category="हॉटेल"><div class="bizicon">🏨</div><div><h3>हॉटेल / रिसॉर्टचे नाव</h3><p>तालुका • पत्ता • संपर्क तपशील नोंदणीनंतर</p><span class="pill">हॉटेल</span></div></div>
+<div class="business" data-category="होमस्टे"><div class="bizicon">🏡</div><div><h3>होमस्टेचे नाव</h3><p>तालुका • पत्ता • संपर्क तपशील नोंदणीनंतर</p><span class="pill">होमस्टे</span></div></div>
+<div class="business" data-category="खानावळ"><div class="bizicon">🍽️</div><div><h3>खानावळ / रेस्टॉरंटचे नाव</h3><p>तालुका • पत्ता • संपर्क तपशील नोंदणीनंतर</p><span class="pill">खानावळ</span></div></div>
+<div class="business" data-category="वॉटर स्पोर्ट्स"><div class="bizicon">🤿</div><div><h3>पर्यटन सेवा प्रदात्याचे नाव</h3><p>तालुका • सेवा तपशील नोंदणीनंतर</p><span class="pill">वॉटर स्पोर्ट्स</span></div></div>
+</div>
+<p id="empty" class="notice hidden" style="margin-top:12px">या प्रकारात सध्या नमुना नोंद उपलब्ध नाही.</p>
+</section>
+<section id="register">
+<div class="cta"><div><h2>तुमचा व्यवसाय नोंदवा</h2><p>डिजिटल सिंधुदुर्गसोबत जोडले जा आणि पर्यटकांपर्यंत पोहोचा.</p></div><a class="btn" href="mailto:digitalsindhudurg@example.com?subject=Business%20Registration%20Enquiry">नोंदणीसाठी संपर्क</a></div>
+<p class="notice" style="margin-top:12px">नोंदणीचा ईमेल सध्या तात्पुरता डेमो पत्ता आहे. प्रत्यक्ष वापरापूर्वी तुमचा अधिकृत मोबाईल / WhatsApp / ईमेल जोडणे आवश्यक आहे. सध्या या पेजवरून माहिती सर्व्हरवर साठवली जात नाही आणि पेमेंट घेतले जात नाही.</p>
+</section>
+</main>
+<footer>© 2026 डिजिटल सिंधुदुर्ग • आपला जिल्हा, आपली डिजिटल ओळख</footer>
+<script>
+function searchItems(){const q=document.getElementById('q').value.trim().toLowerCase();let shown=0;document.querySelectorAll('.business').forEach(el=>{const ok=!q||el.innerText.toLowerCase().includes(q);el.classList.toggle('hidden',!ok);if(ok)shown++});document.getElementById('empty').classList.toggle('hidden',shown>0);document.getElementById('directory').scrollIntoView({behavior:'smooth'});}
+function filterCategory(c){document.getElementById('q').value=c==='सर्व'?'':c;searchItems();}
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')searchItems()});
+</script>
+</body></html>
